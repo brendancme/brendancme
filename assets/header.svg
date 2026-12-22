@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131311"/>
+      <stop offset="1" stop-color="#2a1711"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#e8e4d9" stroke-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#fbfaf6"/>
+      <stop offset="0.6" stop-color="#f0d2b4"/>
+      <stop offset="1" stop-color="#e3a47a"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#e3a47a" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#e3a47a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e3a47a" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1280" height="320" rx="24"/></clipPath>
+    <style>
+      .orb{animation:float 9s ease-in-out infinite alternate}
+      .o2{animation-duration:11s;animation-delay:-3s}
+      .o3{animation-duration:13s;animation-delay:-6s}
+      @keyframes float{from{transform:translate(0,0)}to{transform:translate(60px,-30px)}}
+      .f{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .role{opacity:0;animation:cycle 12s infinite}
+      .r2{animation-delay:4s}.r3{animation-delay:8s}
+      @keyframes cycle{0%{opacity:0;transform:translateY(12px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-12px)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .dot{animation:pulse 2s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+      .rate{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 7s ease-out infinite}
+      @keyframes draw{0%{stroke-dashoffset:1400}55%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <circle class="orb" cx="1040" cy="60" r="160" fill="#8a2a1c" opacity="0.7" filter="url(#blur)"/>
+    <circle class="orb o2" cx="1180" cy="280" r="140" fill="#e3a47a" opacity="0.3" filter="url(#blur)"/>
+    <circle class="orb o3" cx="820" cy="300" r="110" fill="#3f6b5c" opacity="0.35" filter="url(#blur)"/>
+    <rect width="1280" height="320" fill="url(#grid)"/>
+
+    <!-- a funding-rate-like series drawn along the bottom -->
+    <line x1="640" y1="282" x2="1280" y2="282" stroke="#e8e4d9" stroke-opacity="0.12" stroke-dasharray="3 5"/>
+    <polyline class="rate" fill="none" stroke="url(#fade)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"
+      points="640,284 668,280 696,286 724,279 752,283 780,270 808,276 836,262 864,281 892,288 920,284 948,273 976,278 1004,259 1032,266 1060,285 1088,290 1116,281 1144,268 1172,274 1200,255 1228,263 1256,249 1280,257"/>
+
+    <g class="f">
+      <rect x="72" y="62" width="286" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/>
+      <circle class="dot" cx="92" cy="77" r="5" fill="#3ddc84"/>
+      <text x="106" y="82" font-size="14" fill="#cfc9ba" letter-spacing="0.5">researching funding rates · Bitfinex</text>
+
+      <text x="68" y="178" font-size="80" font-weight="800" fill="url(#name)" letter-spacing="-2">Brendan C. Lee</text>
+
+      <text x="72" y="232" font-size="26" fill="#958f82">I'm a</text>
+      <g font-size="26" font-weight="700">
+        <text class="role" x="140" y="232" fill="#f0d2b4">quant trader.</text>
+        <text class="role r2" x="140" y="232" fill="#e3a47a">researcher of funding rates.</text>
+        <text class="role r3" x="140" y="232" fill="#9fd3bf">writer of small research notes.</text>
+      </g>
+      <text class="m" x="72" y="276" font-size="15" fill="#7d776b">$ ls ./research  →  bitfinex-funding-rates/  <tspan fill="#958f82">(drafting)</tspan><tspan class="cur" fill="#e3a47a"> ▍</tspan></text>
+    </g>
+
+    <g class="f" transform="translate(880 82)">
+      <rect width="328" height="150" rx="18" fill="#131311" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="24" y="38" font-size="13" fill="#958f82" letter-spacing="1.5">NOW</text>
+      <circle cx="30" cy="66" r="6" fill="#e3a47a"/><text x="46" y="71" font-size="16" fill="#ffffff">Funding-rate notes</text><text x="304" y="71" font-size="13" fill="#3ddc84" text-anchor="end">research</text>
+      <circle cx="30" cy="96" r="6" fill="#c05a43"/><text x="46" y="101" font-size="16" fill="#ffffff">stable.ag</text><text x="304" y="101" font-size="13" fill="#3ddc84" text-anchor="end">live</text>
+      <circle cx="30" cy="126" r="6" fill="#9fd3bf"/><text x="46" y="131" font-size="16" fill="#ffffff">Fundo</text><text x="304" y="131" font-size="13" fill="#3ddc84" text-anchor="end">live</text>
+    </g>
+  </g>
+</svg>
