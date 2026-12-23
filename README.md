@@ -64,7 +64,7 @@ Two products I'm working on. Both are closed source, so there is no repo to link
 <tr>
 <td width="50%" valign="top">
 
-### [stable.ag](https://stable.ag)
+**[stable.ag](https://stable.ag)**
 
 Find the cheapest way to turn local currency into a stablecoin. Enter an amount, and it compares, live, how much USDT or USDC each exchange really gives you after fees, using each exchange's public order book.
 
@@ -73,7 +73,7 @@ Find the cheapest way to turn local currency into a stablecoin. Enter an amount,
 </td>
 <td width="50%" valign="top">
 
-### [Fundo 放多](https://getfundo.io)
+**[Fundo 放多](https://getfundo.io)**
 
 Automatic management of USD and USDT lending on Bitfinex, so idle funds earn interest every day. The funds stay in your own Bitfinex account.
 
