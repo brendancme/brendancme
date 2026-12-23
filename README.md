@@ -26,11 +26,18 @@ I have recently started writing up small pieces of research on quantitative trad
 > [!NOTE]
 > **Funding rates on Bitfinex.** I'm working through how the funding market there behaves and writing it up as short notes. Each one is published on [brendanc.me](https://brendanc.me/research/) as a web page, with the Markdown source and a PDF alongside, and an arXiv link where there is one. Nothing is out yet; the first notes are in progress.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 **How the notes are published**
 - One folder per note: `index.md`, plus an optional `paper.pdf`
 - Math rendered at build time with KaTeX, with no client-side JavaScript
 - Every page links to its raw Markdown and generates a BibTeX entry
 - English or 繁體中文, with an [RSS feed](https://brendanc.me/rss.xml)
+
+</td>
+<td width="50%" valign="top">
 
 **Stack**
 
@@ -38,8 +45,14 @@ I have recently started writing up small pieces of research on quantitative trad
 
 Astro · TypeScript · KaTeX · GitHub Pages · Cloudflare
 
+<br/>
+
 <a href="https://brendanc.me/research/"><img src="https://img.shields.io/badge/Read-brendanc.me%2Fresearch-1C1B19?style=flat-square"/></a>
 <a href="https://github.com/brendancme/brendancme.github.io"><img src="https://img.shields.io/badge/Source-brendancme.github.io-8A2A1C?style=flat-square"/></a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -47,11 +60,18 @@ Astro · TypeScript · KaTeX · GitHub Pages · Cloudflare
 
 Two products I'm working on. Both are closed source, so there is no repo to link, but both are live.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### [stable.ag](https://stable.ag)
 
 Find the cheapest way to turn local currency into a stablecoin. Enter an amount, and it compares, live, how much USDT or USDC each exchange really gives you after fees, using each exchange's public order book.
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs,cloudflare&perline=3" height="32"/>
+
+</td>
+<td width="50%" valign="top">
 
 ### [Fundo 放多](https://getfundo.io)
 
@@ -59,12 +79,18 @@ Automatic management of USD and USDT lending on Bitfinex, so idle funds earn int
 
 It is the practical side of the funding-rate research above.
 
+</td>
+</tr>
+</table>
+
 <br/>
 
 ## 🏗️ Things I built
 
-<img src="assets/strategy.jpg" width="560" alt="Backtest report with a rising PnL curve above bar charts of profit, volume and position"/>
-<br/><sub>Backtest report: cumulative PnL, per-period profit, volume and position</sub>
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/strategy.jpg" width="100%" alt="Backtest report with a rising PnL curve above bar charts of profit, volume and position"/><br/><sub>Backtest report: cumulative PnL, per-period profit, volume and position</sub></td>
+<td valign="top">
 
 **Quantitative strategy.** A strategy for Bitcoin futures trading, with its own backtesting, stop-loss and take-profit.
 
@@ -72,10 +98,11 @@ In 2020 my group took **1st place** in the FTX HatchQ Trading Competition, and I
 
 <img src="https://skillicons.dev/icons?i=py&perline=1" height="32"/>
 
-<br/>
-
-<img src="assets/ftx.jpg" width="560" alt="Screenshot of the FTX exchange front page"/>
-<br/><sub>The FTX exchange, whose HTTP API the library wraps</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/ftx.jpg" width="100%" alt="Screenshot of the FTX exchange front page"/><br/><sub>The FTX exchange, whose HTTP API the library wraps</sub></td>
+<td valign="top">
 
 **[FTX API Wrapper](https://github.com/brendancme/ftx-api-wrapper-python3)**: an unofficial Python wrapper for the FTX exchange HTTP API, for fetching market data, placing orders and building third-party clients.
 
@@ -83,6 +110,10 @@ In 2020 my group took **1st place** in the FTX HatchQ Trading Competition, and I
 - Withdrawals deliberately unsupported, for asset safety
 
 <sub>FTX ceased operating in November 2022; the code is kept for reference.</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -143,21 +174,12 @@ In 2020 my group took **1st place** in the FTX HatchQ Trading Competition, and I
 <summary><b>🌐 Sites I have looked after</b></summary>
 <br/>
 
-<a href="https://stable.ag"><img src="assets/stable.jpg" width="320" alt="Screenshot of the stable.ag home page, comparing how much USDT each exchange gives for 100,000 TWD"/></a>
-
-**[stable.ag](https://stable.ag)** (2026 – now). Compares, live, how much USDT or USDC each exchange really gives you for an amount of local currency. Closed source.
-
-<a href="https://getfundo.io"><img src="assets/fundo.jpg" width="320" alt="Screenshot of the Fundo home page"/></a>
-
-**[Fundo 放多](https://getfundo.io)** (now). Automatic USD and USDT lending on Bitfinex, with the funds staying in your own Bitfinex account. Closed source.
-
-<a href="https://www.grenade.tw/"><img src="assets/grenade.jpg" width="320" alt="Screenshot of the Grenade home page"/></a>
-
-**[Grenade](https://www.grenade.tw/)** (2020 – now). Website for a Taiwanese crypto media outlet covering exchanges, crypto cards and AI tools. I have looked after the site since 2020, through several rebuilds. WordPress, Blocksy and Elementor.
-
-<a href="https://evernewcap.com/"><img src="assets/evernew.jpg" width="320" alt="Screenshot of the Evernew Capital home page"/></a>
-
-**[Evernew Capital](https://evernewcap.com/)** (2020 – 2025). Website for a crypto venture fund founded in 2018. I looked after it as the fund's IT support; first built on WordPress, it now runs on Hugo.
+| | |
+|---|---|
+| <a href="https://stable.ag"><img src="assets/stable.jpg" width="320" alt="Screenshot of the stable.ag home page, comparing how much USDT each exchange gives for 100,000 TWD"/></a> | **[stable.ag](https://stable.ag)** (2026 – now). Compares, live, how much USDT or USDC each exchange really gives you for an amount of local currency. Closed source. |
+| <a href="https://getfundo.io"><img src="assets/fundo.jpg" width="320" alt="Screenshot of the Fundo home page"/></a> | **[Fundo 放多](https://getfundo.io)** (now). Automatic USD and USDT lending on Bitfinex, with the funds staying in your own Bitfinex account. Closed source. |
+| <a href="https://www.grenade.tw/"><img src="assets/grenade.jpg" width="320" alt="Screenshot of the Grenade home page"/></a> | **[Grenade](https://www.grenade.tw/)** (2020 – now). Website for a Taiwanese crypto media outlet covering exchanges, crypto cards and AI tools. I have looked after the site since 2020, through several rebuilds. WordPress, Blocksy and Elementor. |
+| <a href="https://evernewcap.com/"><img src="assets/evernew.jpg" width="320" alt="Screenshot of the Evernew Capital home page"/></a> | **[Evernew Capital](https://evernewcap.com/)** (2020 – 2025). Website for a crypto venture fund founded in 2018. I looked after it as the fund's IT support; first built on WordPress, it now runs on Hugo. |
 
 </details>
 
